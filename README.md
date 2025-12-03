@@ -46,7 +46,7 @@ Sistem ini dirancang untuk mengatasi keterbatasan model N-Gram murni yang sering
 | 5 | Model Fuzzy Manual | Fuzzy Logic dengan parameter manual |
 | 6 | Model Fuzzy GA | Optimasi parameter menggunakan Genetic Algorithm |
 | 7 | Model Fuzzy PSO | Optimasi parameter menggunakan PSO |
-| 8 | Pengujian 5 Skenario | Evaluasi komprehensif keempat model |
+| 8 | Pengujian 4 Skenario | Evaluasi komprehensif keempat model |
 | 9 | Perbandingan Waktu | Benchmark kecepatan inferensi |
 | 10 | Analisis Komprehensif | Perbandingan dan visualisasi hasil |
 | 11 | Export Model | Menyimpan model untuk deployment Streamlit |
@@ -182,4 +182,4 @@ pip install datasets scikit-fuzzy deap matplotlib seaborn pandas numpy tqdm ipyw
 
 ---
 
-*Final Project Kecerdasan Komputasional - Semester Ganjil 2024/2025*
+*Final Project Kecerdasan Komputasional - Semester Ganjil 2025/2026*
